@@ -218,9 +218,12 @@ spatial-query-engine/
 ### Prerequisites
 
 - **Docker** and **Docker Compose** installed
-- **Python 3** with `pandas` and `pyarrow` (used by `fetch_data.py` to convert the legacy CSV to Parquet)
+- **Python 3** with `pandas` and `pyarrow` — used by `fetch_data.py` to convert the legacy CSV to Parquet. Install with:
+  ```bash
+  pip install pandas pyarrow
+  ```
 - ~10 GB free disk for the full dataset (or a few hundred MB for the test set)
-- The three JARs in `jars/` (Sedona + GeoTools — see step 3)
+- The two JARs in `jars/` (Sedona + GeoTools — see step 3)
 
 ### Step 1 — Clone the repository
 
